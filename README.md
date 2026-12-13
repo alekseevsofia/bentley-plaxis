@@ -123,3 +123,4 @@ The plastic calculation gives an immediate (undrained or drained) response with 
 Bentley Plaxis is a product of Bentley Systems. Plaxis, Bentley, and related names are trademarks of their respective owners. This page is an independent reference; consult Bentley documentation for version-specific behavior and licensing.
 
 <!-- m:678eb2e38b -->
+
